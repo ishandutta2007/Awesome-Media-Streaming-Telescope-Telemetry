@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry?style=social" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry" alt="Open Issues"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Media-Streaming-Telescope-Telemetry" alt="License"/></a>
@@ -70,63 +70,63 @@ The industry demonstrates a **moderately fragmented** ecosystem:
 
 ## 💻 Open-Source GitHub Projects
 
-*Leading open-source telescope control systems, planetariums, autoguiders, and telemetry frameworks, sorted in descending order of GitHub star count.*
+*Leading open-source telescope control systems, planetariums, autoguiders, and telemetry frameworks, sorted in descending order of GitHub Stars_Count.*
 
-1. **[Stellarium](https://github.com/Stellarium/stellarium)** [![GitHub stars](https://img.shields.io/github/stars/Stellarium/stellarium?style=social&color=white)](https://github.com/Stellarium/stellarium/stargazers)  
+1. **[Stellarium](https://github.com/Stellarium/stellarium)** [![GitHub_Stars](https://img.shields.io/github/stars/Stellarium/stellarium?style=social&color=white)](https://github.com/Stellarium/stellarium/stargazers)  
    ⭐ Real-time 3D OpenGL planetarium rendering realistic skies with atmosphere, planets, deep-sky catalogs, and telescope control plugins for desktop operating systems.
 
-2. **[OpenSpace](https://github.com/OpenSpace/OpenSpace)** [![GitHub stars](https://img.shields.io/github/stars/OpenSpace/OpenSpace?style=social&color=white)](https://github.com/OpenSpace/OpenSpace/stargazers)  
+2. **[OpenSpace](https://github.com/OpenSpace/OpenSpace)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSpace/OpenSpace?style=social&color=white)](https://github.com/OpenSpace/OpenSpace/stargazers)  
    ⭐ Interactive astrovisualization engine designed to visualize the known universe and dynamic space missions using real-time data feeds for planetariums and research facilities.
 
-3. **[OpenAstroTracker](https://github.com/OpenAstroTech/OpenAstroTracker)** [![GitHub stars](https://img.shields.io/github/stars/OpenAstroTech/OpenAstroTracker?style=social&color=white)](https://github.com/OpenAstroTech/OpenAstroTracker/stargazers)  
+3. **[OpenAstroTracker](https://github.com/OpenAstroTech/OpenAstroTracker)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenAstroTech/OpenAstroTracker?style=social&color=white)](https://github.com/OpenAstroTech/OpenAstroTracker/stargazers)  
    ⭐ Open-source 3D-printed motorized equatorial tracking mount for DSLRs and small telescopes, featuring autoguiding, GoTo positioning, and INDI/ASCOM compatibility.
 
-4. **[Astrometry.net](https://github.com/dstndstn/astrometry.net)** [![GitHub stars](https://img.shields.io/github/stars/dstndstn/astrometry.net?style=social&color=white)](https://github.com/dstndstn/astrometry.net/stargazers)  
+4. **[Astrometry.net](https://github.com/dstndstn/astrometry.net)** [![GitHub_Stars](https://img.shields.io/github/stars/dstndstn/astrometry.net?style=social&color=white)](https://github.com/dstndstn/astrometry.net/stargazers)  
    ⭐ Blind astronomical plate-solving engine that analyzes raw astrophotography images and accurately resolves celestial pointing coordinates (RA/Dec), scale, and field rotation.
 
-5. **[INDI Library](https://github.com/indilib/indi)** [![GitHub stars](https://img.shields.io/github/stars/indilib/indi?style=social&color=white)](https://github.com/indilib/indi/stargazers)  
+5. **[INDI Library](https://github.com/indilib/indi)** [![GitHub_Stars](https://img.shields.io/github/stars/indilib/indi?style=social&color=white)](https://github.com/indilib/indi/stargazers)  
    ⭐ Cross-platform instrumentation control protocol and hardware driver library for telescopes, CCD/CMOS cameras, focusers, filter wheels, and observatory domes.
 
-6. **[Astroberry Server](https://github.com/rkaczorek/astroberry-server)** [![GitHub stars](https://img.shields.io/github/stars/rkaczorek/astroberry-server?style=social&color=white)](https://github.com/rkaczorek/astroberry-server/stargazers)  
+6. **[Astroberry Server](https://github.com/rkaczorek/astroberry-server)** [![GitHub_Stars](https://img.shields.io/github/stars/rkaczorek/astroberry-server?style=social&color=white)](https://github.com/rkaczorek/astroberry-server/stargazers)  
    ⭐ Complete Linux-based observatory control environment optimized for Raspberry Pi, offering preconfigured INDI servers, KStars/Ekos, and browser-accessible remote desktop controls.
 
-7. **[PHD2 Guiding](https://github.com/OpenPHDGuiding/phd2)** [![GitHub stars](https://img.shields.io/github/stars/OpenPHDGuiding/phd2?style=social&color=white)](https://github.com/OpenPHDGuiding/phd2/stargazers)  
+7. **[PHD2 Guiding](https://github.com/OpenPHDGuiding/phd2)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenPHDGuiding/phd2?style=social&color=white)](https://github.com/OpenPHDGuiding/phd2/stargazers)  
    ⭐ Gold-standard telescope autoguiding software providing sub-pixel drift analysis, adaptive calibration, and closed-loop pulse corrections for high-precision deep-sky exposures.
 
-8. **[KStars](https://github.com/KDE/kstars)** [![GitHub stars](https://img.shields.io/github/stars/KDE/kstars?style=social&color=white)](https://github.com/KDE/kstars/stargazers)  
+8. **[KStars](https://github.com/KDE/kstars)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/kstars?style=social&color=white)](https://github.com/KDE/kstars/stargazers)  
    ⭐ Full-featured desktop planetarium suite bundling the Ekos observatory automation engine for automated autofocusing, autoguiding, dome control, and sequencing.
 
-9. **[N.I.N.A. (Nighttime Imaging 'N' Astronomy)](https://github.com/isbeorn/nina)** [![GitHub stars](https://img.shields.io/github/stars/isbeorn/nina?style=social&color=white)](https://github.com/isbeorn/nina/stargazers)  
+9. **[N.I.N.A. (Nighttime Imaging 'N' Astronomy)](https://github.com/isbeorn/nina)** [![GitHub_Stars](https://img.shields.io/github/stars/isbeorn/nina?style=social&color=white)](https://github.com/isbeorn/nina/stargazers)  
    ⭐ Comprehensive astrophotography automation suite for Windows, providing multi-camera sequencing, flat-panel coordination, advanced focus curves, and robotic device management.
 
-10. **[WorldWide Telescope (Client)](https://github.com/WorldWideTelescope/wwt-windows-client)** [![GitHub stars](https://img.shields.io/github/stars/WorldWideTelescope/wwt-windows-client?style=social&color=white)](https://github.com/WorldWideTelescope/wwt-windows-client/stargazers)  
+10. **[WorldWide Telescope (Client)](https://github.com/WorldWideTelescope/wwt-windows-client)** [![GitHub_Stars](https://img.shields.io/github/stars/WorldWideTelescope/wwt-windows-client?style=social&color=white)](https://github.com/WorldWideTelescope/wwt-windows-client/stargazers)  
     ⭐ Open-source astronomical visualization platform featuring multi-wavelength sky surveys, immersive tour creation, and full planetarium dome projection control.
 
-11. **[Astra](https://github.com/ppp-one/astra)** [![GitHub stars](https://img.shields.io/github/stars/ppp-one/astra?style=social&color=white)](https://github.com/ppp-one/astra/stargazers)  
+11. **[Astra](https://github.com/ppp-one/astra)** [![GitHub_Stars](https://img.shields.io/github/stars/ppp-one/astra?style=social&color=white)](https://github.com/ppp-one/astra/stargazers)  
     ⭐ Fully autonomous robotic observatory orchestration software built on ASCOM Alpaca and FastAPI, managing automated plate-solving and observations across professional facilities.
 
-12. **[I, Voyager Planetarium](https://github.com/ivoyager/planetarium)** [![GitHub stars](https://img.shields.io/github/stars/ivoyager/planetarium?style=social&color=white)](https://github.com/ivoyager/planetarium/stargazers)  
+12. **[I, Voyager Planetarium](https://github.com/ivoyager/planetarium)** [![GitHub_Stars](https://img.shields.io/github/stars/ivoyager/planetarium?style=social&color=white)](https://github.com/ivoyager/planetarium/stargazers)  
     ⭐ Open-source planetarium and space simulator built on the Godot Engine, featuring 70,000+ minor planets, accurate orbital mechanics, and realistic celestial physics.
 
-13. **[rDUINOScope](https://github.com/dEskoG/rDUINOScope)** [![GitHub stars](https://img.shields.io/github/stars/dEskoG/rDUINOScope?style=social&color=white)](https://github.com/dEskoG/rDUINOScope/stargazers)  
+13. **[rDUINOScope](https://github.com/dEskoG/rDUINOScope)** [![GitHub_Stars](https://img.shields.io/github/stars/dEskoG/rDUINOScope?style=social&color=white)](https://github.com/dEskoG/rDUINOScope/stargazers)  
     ⭐ Arduino and touch-screen powered standalone telescope GoTo controller delivering celestial object tracking, star alignment algorithms, and stepper motor motion control.
 
-14. **[ASCOM Remote](https://github.com/ASCOMInitiative/ASCOMRemote)** [![GitHub stars](https://img.shields.io/github/stars/ASCOMInitiative/ASCOMRemote?style=social&color=white)](https://github.com/ASCOMInitiative/ASCOMRemote/stargazers)  
+14. **[ASCOM Remote](https://github.com/ASCOMInitiative/ASCOMRemote)** [![GitHub_Stars](https://img.shields.io/github/stars/ASCOMInitiative/ASCOMRemote?style=social&color=white)](https://github.com/ASCOMInitiative/ASCOMRemote/stargazers)  
     ⭐ Reference server implementation of the ASCOM Alpaca REST standard, enabling cross-platform network control of telescopes, cameras, and observatory sensors via HTTP/JSON.
 
-15. **[astrolive](https://github.com/mawinkler/astrolive)** [![GitHub stars](https://img.shields.io/github/stars/mawinkler/astrolive?style=social&color=white)](https://github.com/mawinkler/astrolive/stargazers)  
+15. **[astrolive](https://github.com/mawinkler/astrolive)** [![GitHub_Stars](https://img.shields.io/github/stars/mawinkler/astrolive?style=social&color=white)](https://github.com/mawinkler/astrolive/stargazers)  
     ⭐ Asynchronous ASCOM-to-MQTT bridge exposing real-time telescope, camera, focuser, and dome telemetry into Home Assistant and Grafana IoT dashboards.
 
-16. **[SensorKit](https://github.com/sensorkit/sensorkit)** [![GitHub stars](https://img.shields.io/github/stars/sensorkit/sensorkit?style=social&color=white)](https://github.com/sensorkit/sensorkit/stargazers)  
+16. **[SensorKit](https://github.com/sensorkit/sensorkit)** [![GitHub_Stars](https://img.shields.io/github/stars/sensorkit/sensorkit?style=social&color=white)](https://github.com/sensorkit/sensorkit/stargazers)  
     ⭐ Autonomous observatory management software tailored for space domain awareness and time-domain astronomy, utilizing NATS microservices and ASCOM Alpaca integrations.
 
-17. **[LUNA](https://github.com/OnStepNinja/LUNA)** [![GitHub stars](https://img.shields.io/github/stars/OnStepNinja/LUNA?style=social&color=white)](https://github.com/OnStepNinja/LUNA/stargazers)  
+17. **[LUNA](https://github.com/OnStepNinja/LUNA)** [![GitHub_Stars](https://img.shields.io/github/stars/OnStepNinja/LUNA?style=social&color=white)](https://github.com/OnStepNinja/LUNA/stargazers)  
     ⭐ ESP32 firmware running Model Context Protocol (MCP) servers and Lua engines, enabling AI-assisted telescope control workflows through Claude and N.I.N.A.
 
-18. **[RemoteObservatory](https://github.com/gnthibault/RemoteObservatory)** [![GitHub stars](https://img.shields.io/github/stars/gnthibault/RemoteObservatory?style=social&color=white)](https://github.com/gnthibault/RemoteObservatory/stargazers)  
+18. **[RemoteObservatory](https://github.com/gnthibault/RemoteObservatory)** [![GitHub_Stars](https://img.shields.io/github/stars/gnthibault/RemoteObservatory?style=social&color=white)](https://github.com/gnthibault/RemoteObservatory/stargazers)  
     ⭐ Python-powered astronomical observatory automation suite coordinating mount slew, image acquisition sequences, weather telemetry, and safety shutdowns.
 
-19. **[PlanetFlow](https://github.com/CODEJIN/planetflow)** [![GitHub stars](https://img.shields.io/github/stars/CODEJIN/planetflow?style=social&color=white)](https://github.com/CODEJIN/planetflow/stargazers)  
+19. **[PlanetFlow](https://github.com/CODEJIN/planetflow)** [![GitHub_Stars](https://img.shields.io/github/stars/CODEJIN/planetflow?style=social&color=white)](https://github.com/CODEJIN/planetflow/stargazers)  
     ⭐ Automated planetary image processing pipeline featuring cross-platform GUI utilities for wavelets, alignment sharpening, background neutralization, and color balancing.
 
 ---
