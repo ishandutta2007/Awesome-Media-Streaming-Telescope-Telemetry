@@ -1,6 +1,6 @@
 # Awesome-Media-Streaming-Telescope-Telemetry
 
-# Top Media Streaming & Telescope Telemetry Ecosystem
+## Top Media Streaming & Telescope Telemetry Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Remote Telescope Control, Astrophotography Streaming & Observatory Telemetry*  
